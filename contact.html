@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | CarePlus Clinic</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Top Information Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <span>Mon - Sat: 9:00 AM - 8:00 PM</span>
+            <span>Hyderabad, Telangana</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="header">
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">
+                Care<span>Plus</span>
+                <small>CLINIC</small>
+            </a>
+
+            <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-controls="navLinks"
+                aria-expanded="false">
+                &#9776;
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="services.html">Services</a>
+                <a href="doctors.html">Doctors</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+
+            <a href="#appointmentForm"
+                class="btn btn-primary nav-button">
+                Book Appointment
+            </a>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Page Banner -->
+        <section class="page-banner">
+            <div class="container">
+
+                <span class="section-label">
+                    GET IN TOUCH
+                </span>
+
+                <h1>Contact CarePlus Clinic</h1>
+
+                <p>
+                    Have questions about our healthcare services?
+                    Connect with our team or explore our
+                    demonstration appointment form.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- Contact Information and Appointment Form -->
+        <section class="section">
+            <div class="container contact-grid">
+
+                <!-- Contact Information -->
+                <div class="contact-info">
+
+                    <h2>Contact Information</h2>
+
+                    <div class="contact-item">
+
+                        <h3>Clinic Address</h3>
+
+                        <p>
+                            CarePlus Clinic
+                        </p>
+
+                        <p>
+                            Hyderabad, Telangana, India
+                        </p>
+
+                    </div>
+
+                    <div class="contact-item">
+
+                        <h3>Phone Number</h3>
+
+                        <p id="clinicPhone">
+                            +91 00000 11111
+                        </p>
+
+                        <small>Sample phone number</small>
+
+                    </div>
+
+                    <div class="contact-item">
+
+                        <h3>Email Address</h3>
+
+                        <p>
+                            contact@careplus.example
+                        </p>
+
+                    </div>
+
+                    <div class="contact-item">
+
+                        <h3>Working Hours</h3>
+
+                        <p>
+                            Monday - Saturday
+                        </p>
+
+                        <p>
+                            9:00 AM - 8:00 PM
+                        </p>
+
+                        <p>
+                            Sunday: Closed
+                        </p>
+
+                    </div>
+
+                    <div class="contact-item">
+
+                        <h3>Appointment Information</h3>
+
+                        <p>
+                            Explore our available healthcare
+                            services and specialist doctors
+                            before selecting a consultation.
+                        </p>
+
+                    </div>
+
+                    <a href="doctors.html"
+                        class="btn btn-primary">
+                        View Our Doctors
+                    </a>
+
+                </div>
+
+                <!-- Appointment Form -->
+                <form class="contact-form"
+                    id="appointmentForm"
+                    method="post">
+
+                    <h2>Book an Appointment</h2>
+
+                    <p>
+                        This is a demonstration form.
+                        Please use fictional information only.
+                        No appointment will actually be booked.
+                    </p>
+
+                    <br>
+
+                    <div class="form-group">
+
+                        <label for="fullName">
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="fullName"
+                            placeholder="Enter a sample name"
+                            required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="patient@example.com"
+                            required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="phone">
+                            Phone Number
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            placeholder="Enter a sample phone number"
+                            pattern="[0-9]{10}"
+                            title="Enter a 10-digit phone number"
+                            required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="service">
+                            Select Medical Service
+                        </label>
+
+                        <select id="service" required>
+
+                            <option value="">
+                                Choose a service
+                            </option>
+
+                            <option value="general-medicine">
+                                General Medicine
+                            </option>
+
+                            <option value="cardiology">
+                                Cardiology
+                            </option>
+
+                            <option value="pediatrics">
+                                Pediatrics
+                            </option>
+
+                            <option value="dermatology">
+                                Dermatology
+                            </option>
+
+                            <option value="health-checkups">
+                                Health Checkups
+                            </option>
+
+                            <option value="diagnostics">
+                                Diagnostic Services
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="appointmentDate">
+                            Preferred Appointment Date
+                        </label>
+
+                        <input
+                            type="date"
+                            id="appointmentDate"
+                            required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="appointmentTime">
+                            Preferred Time
+                        </label>
+
+                        <select id="appointmentTime" required>
+
+                            <option value="">
+                                Choose a time
+                            </option>
+
+                            <option value="morning">
+                                Morning: 9 AM - 12 PM
+                            </option>
+
+                            <option value="afternoon">
+                                Afternoon: 12 PM - 4 PM
+                            </option>
+
+                            <option value="evening">
+                                Evening: 4 PM - 8 PM
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="message">
+                            Additional Message (Optional)
+                        </label>
+
+                        <textarea
+                            id="message"
+                            placeholder="Enter a fictional sample message"></textarea>
+
+                    </div>
+
+                    <button
+                        type="submit"
+                        class="btn btn-primary">
+
+                        Submit Appointment Request
+
+                    </button>
+
+                    <div
+                        id="formMessage"
+                        class="form-message"
+                        role="status"
+                        aria-live="polite"></div>
+
+                </form>
+
+            </div>
+        </section>
+
+        <!-- Frequently Asked Questions -->
+        <section class="section about-preview">
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-label">
+                        COMMON QUESTIONS
+                    </span>
+
+                    <h2>Frequently Asked Questions</h2>
+
+                    <p>
+                        Find answers to common questions
+                        about our sample clinic.
+                    </p>
+
+                </div>
+
+                <div class="card-grid">
+
+                    <article class="service-card">
+
+                        <div class="service-icon">?</div>
+
+                        <h3>How do I book an appointment?</h3>
+
+                        <p>
+                            You can explore the demonstration
+                            appointment form available on
+                            this contact page.
+                        </p>
+
+                    </article>
+
+                    <article class="service-card">
+
+                        <div class="service-icon">◷</div>
+
+                        <h3>What are the clinic timings?</h3>
+
+                        <p>
+                            Our sample clinic operates from
+                            Monday to Saturday, between
+                            9:00 AM and 8:00 PM.
+                        </p>
+
+                    </article>
+
+                    <article class="service-card">
+
+                        <div class="service-icon">+</div>
+
+                        <h3>What services are available?</h3>
+
+                        <p>
+                            General Medicine, Cardiology,
+                            Pediatrics, Dermatology,
+                            Health Checkups and Diagnostics.
+                        </p>
+
+                        <a href="services.html">
+                            Explore Services &rarr;
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="cta-section">
+            <div class="container cta-content">
+
+                <div>
+
+                    <h2>Your Health Is Our Priority</h2>
+
+                    <p>
+                        Discover our healthcare services
+                        and meet our specialist doctors.
+                    </p>
+
+                </div>
+
+                <a href="services.html" class="btn btn-white">
+                    Explore Services
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+
+            <div>
+
+                <h2>CarePlus Clinic</h2>
+
+                <p>
+                    Providing compassionate and quality
+                    healthcare for every patient.
+                </p>
+
+            </div>
+
+            <div>
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="services.html">Services</a>
+                <a href="doctors.html">Doctors</a>
+                <a href="contact.html">Contact</a>
+
+            </div>
+
+            <div>
+
+                <h3>Our Services</h3>
+
+                <a href="services.html">General Medicine</a>
+                <a href="services.html">Cardiology</a>
+                <a href="services.html">Pediatrics</a>
+                <a href="services.html">Health Checkups</a>
+
+            </div>
+
+            <div>
+
+                <h3>Visit Us</h3>
+
+                <p>Hyderabad, Telangana, India</p>
+                <p>Monday - Saturday</p>
+                <p>9:00 AM - 8:00 PM</p>
+
+                <a href="contact.html">Contact Information</a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 CarePlus Clinic. All rights reserved.
+            </p>
+
+            <p>
+                Demonstration website — not a real medical provider.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+
+</body>
+
+</html>
